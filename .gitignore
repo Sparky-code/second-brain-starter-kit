@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Obsidian per-machine state (when users open the vault)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/.trash/
+.trash/
+
+# Editor noise
+*.tmp
+*~
